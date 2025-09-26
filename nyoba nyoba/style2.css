@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fafafa;
+    }
+    
+    .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: white;
+    border-bottom: 1px solid #dbdbdb;
+    position: sticky;
+    top: 0;
+    }
+    
+    .logo {
+    font-family: 'Billabong', cursive;
+    font-size: 28px;
+    }
+    
+    .search {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    }
+    
+    .main {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    }
+    
+    .stories {
+    display: flex;
+    overflow-x: auto;
+    margin-bottom: 20px;
+    }
+    
+    .story {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-size: 12px;
+    }
+    
+    .post {
+    background: white;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    }
+    
+    .post-header {
+    padding: 10px;
+    font-weight: bold;
+    }
+    
+    .post-img {
+    width: 100%;
+    height: auto;
+    }
+    
+    .post-actions {
+    padding: 10px;
+    font-size: 18px;
+    }
+    
+    .post-caption {
+    padding: 0 10px 10px;
+    font-size: 14px;
+    }
+    .pesan-ikon{
+        position: absolute;
+        top: 20px;
+        right: 15px;
+        font-size: 20px;
+        color:black;
+        cursor: pointer;
+        
+    }
+    .navbar{
+        position: relative;}
+
+      .post-img{
+        max-width: 1000%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px;
+        object-fit: cover;
+    }

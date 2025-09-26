@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instagram - Beranda</title>
+  <link rel="stylesheet" href="style2.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="navbar"></div>
+  <h2>Instagram</h2>
+    <input type="text"
+    placeholder="search"
+    class="search"/>
+  <i class="fas 
+  fa-comment-dots pesan-ikon"
+  onclick="bukaPesan()"></i>
+  <span id="userDisplay"></span>
+  
+</div>
+</div>
+
+  <div class="main">
+    <div class="stories">
+      <div class="story">Your Story</div>
+      <div class="story">Friend 1</div>
+      <div class="story">Friend 2</div>
+      <div class="story">Friend 3</div>
+    </div>
+</div>
+</div>
+    <div class="post">
+      <div class="post-header">
+        <strong>1608_img</strong>
+      </div>
+      <img src="shar.jpg" style="max-width: 1000%; height: 1000px; margin:0 auto; object-fit: cover; " />
+      <div class="post-actions">
+        ❤ 💬 📤
+      </div>
+      <div class="post-caption">
+       <h3> <strong>loveee</strong> 1 tahun kitaaa ❤ </h3>
+      </div>
+    </div>
+
+    <div class="post">
+      <div class="post-header">
+        <strong>teman_kamu</strong>
+      </div>
+      <img src="fik.jpg"style="max-width: 1000%; height: 1000px; margin:0 auto; object-fit: cover;"/>
+      <div class="post-actions"> ❤ 💬 📤
+    </div>
+    <div class="post-caption">
+      <h3><strong>SAYANGG</strong> HEHEHEHE😍</h3>
+      <img 
+      src=" https://via.placeholder.com/300"
+      class="post-img">
+</div>
+</div>
+</body>
+</html>
+
+<h3>Tambah Catatan</h3>
+<input type="text" id="taskInput" placeholder="Tulis tugas/catatan">
+<button onclick="tambahCatatan()">Tambah</button>
+
+<ul id="taskList"></ul>
+
+<script>
+  // Ambil nama user & tampilkan
+  const user = localStorage.getItem('user');
+  if (!user) window.location.href = 'login.html';
+  document.getElementById('user').textContent = user;
+
+  // Logout
+  function logout() {
+    localStorage.removeItem('user');
+    window.location.href = 'login.html';
+  }
+
+  // Tambah catatan
+  function tambahCatatan() {
+    const input = document.getElementById('taskInput');
+    const tugas = input.value.trim();
+    if (tugas === '') return;
+
+    const tugasSebelumnya = JSON.parse(localStorage.getItem('tugas')) || [];
+    tugasSebelumnya.push(tugas);
+    localStorage.setItem('tugas', JSON.stringify(tugasSebelumnya));
+    input.value = '';
+    tampilkanTugas();
+  }
+
+  // Tampilkan semua catatan
+  function tampilkanTugas() {
+    const list = document.getElementById('taskList');
+    const tugas = JSON.parse(localStorage.getItem('tugas')) || [];
+    list.innerHTML = '';
+  }
+  <button onclick="logout()">logout</button>
